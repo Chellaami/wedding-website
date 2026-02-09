@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #faf7f5;
+  color: #333;
+  text-align: center;
+}
+
+.hero {
+  background: #e8dcd4;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.date {
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+#countdown {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #b08d57;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-top: 20px;
+}
+
+.button:hover {
+  background: #9a7846;
+}
+
+footer {
+  padding: 30px;
+  background: #eee;
+  font-size: 0.9rem;
+}
